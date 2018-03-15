@@ -1,1 +1,1 @@
-Welcome to the gRPC-FMU wiki!
+Welcome to the FMU-proxy wiki!
