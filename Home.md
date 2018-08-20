@@ -6,4 +6,4 @@ Server implementations already exists for C++ and JVM, while clients implementat
 
 FMU-proxy is different from other framework for distributed FMU invocations such as [DACCOSIM](https://sourcesup.renater.fr/daccosim/), [FMI GO!](https://mimmi.math.umu.se/cosimulation/fmigo) and [Coral](https://github.com/viproma/coral) in that it completely separates itself from the master algorithm. FMU-proxy is a completely standalone project which provides access to FMUs over the wire. And just that. 
 
-The idea is that other applications should use FMU-proxy whenever FMUs are required to run distributed, rather than having each one creating their own solution.
+The idea is that other applications should use FMU-proxy whenever FMUs are required to run distributed, rather than having each application creating their own solution.
