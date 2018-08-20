@@ -4,6 +4,6 @@ FMU-proxy is a framework for accessing FMUs in a language and platform independe
 
 Server implementations already exists for C++ and JVM, while clients implementations exists for C++, JVM, Python and JavaScript. And its easy to add more, as the RPC generates most of the code for you! 
 
-FMU-proxy is different from other framework for distributed FMU invocations such as DACCOSIM, FMI GO! and Coral in that it completely separates itself from the master algorithm. FMU-proxy _just_ gives you access to an FMU over the wire. 
+FMU-proxy is different from other framework for distributed FMU invocations such as [DACCOSIM](https://sourcesup.renater.fr/daccosim/), [FMI GO!](https://github.com/viproma/coral) and Coral in that it completely separates itself from the master algorithm. FMU-proxy is a completely standalone project which provides access to FMUs over the wire. And just that. 
 
-The idea is that other applications should use FMU-proxy for networking, in stead of each one creating their own solution.
+The idea is that other applications should use FMU-proxy whenever FMUs are required to run distributed, rather than having each one creating their own solution.
