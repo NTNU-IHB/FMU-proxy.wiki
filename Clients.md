@@ -1,8 +1,8 @@
 Clients have been implemented for C++, JVM, Python and JavaScript.
 
 * C++
- * gRPC (HTTP2)
- * Thrift (TCP/IP)
+  * gRPC (HTTP2)
+  * Thrift (TCP/IP)
 
 * JVM
  * gRPC (HTTP2)
